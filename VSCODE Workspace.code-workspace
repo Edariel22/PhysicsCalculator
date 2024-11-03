@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "../../VSCODE"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"format": "cpp",
+			"vector": "cpp",
+			"xstring": "cpp",
+			"iostream": "cpp"
+		}
+	}
+}
