@@ -75,7 +75,7 @@ g++ -std=c++11 -Wall -Wextra PhyscsGPT.cpp Vectors.cpp -o physics-calculator.exe
 
 This command has not been executed during the documentation update and is not a verified clean build. The original code uses Windows-specific _popen/_pclose and cls. Gnuplot is required for interactive plotting. Physics.cpp has a mismatched brace/default block, undeclared functions at their call sites, a case-mismatched duplicate header include and a vector construction that requires a missing default constructor. Local fixes would be required before using it as a build target.
 
-Avoid executing the old committed EXE files without establishing provenance; compile from reviewed source instead.
+Compiled executables are no longer kept in the repository; compile from reviewed source instead.
 
 ### Reference cases for local tests
 
@@ -97,4 +97,4 @@ These are mathematical reference values, not recorded passing tests.
 - For a maintained edition, isolate pure calculations from console I/O, fix the build, validate units and edge cases, add automated tests and optionally replace external plotting with portable data visualization.
 - The historical source explicitly identifies AI-assisted plotting code; preserve that attribution.
 
-This repository is a learning artifact, not a validated scientific or engineering solver. The original application code, executables and historical numerical files are unchanged by this documentation update.
+This repository is a learning artifact, not a validated scientific or engineering solver. The original application code and historical numerical files are unchanged by this documentation update.
